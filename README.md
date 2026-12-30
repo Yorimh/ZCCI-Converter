@@ -2,6 +2,9 @@
 
 Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,para o emulador Azahar. Ajuda a economizar espaço no celular sem precisar de computador.
 
+## Capturas de tela
+<img src="docs/prints/1.png" width="240"> <img src="docs/prints/2.png" width="240"> <img src="docs/prints/3.png" width="240">
+
 ## Recursos
 - Comprime .3ds e .cci para .zcci
 - Extrai .zcci de volta para .3ds ou .cci
@@ -18,9 +21,6 @@ Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,par
 1. Escolha Comprimir, Extrair ou Verificar.
 2. Selecione um arquivo ou uma pasta.
 3. Toque em Iniciar.
-
-## Capturas de tela
-<img src="docs/prints/1.png" width="240"> <img src="docs/prints/2.png" width="240"> <img src="docs/prints/3.png" width="240">
 
 ## Avisos
 Use apenas dumps descriptografados dos seus próprios jogos. Guarde os originais até testar o `.zcci` no emulador.
