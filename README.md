@@ -10,7 +10,7 @@ Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,par
 - Extrai .zcci de volta para .3ds ou .cci
 - Verifica pelo cabeçalho se a ROM está criptografada
 - Processa um arquivo ou uma pasta inteira
-- 4 níveis de compressão e escolha de núcleos
+- 4 níveis de compressão e escolha de núcleos do processador para acelerar compressão em massa
 - Mostra o tamanho antes e depois
 - Continua em segundo plano e permite cancelar
 - Pode apagar o original depois de conferir
