@@ -1,3 +1,5 @@
+<p align="center"><img src="logo-zcci.png" width="140"></p>
+
 # ZCCI Converter
 
 Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,para o emulador Azahar. Ajuda a economizar espaço no celular sem precisar de computador.
