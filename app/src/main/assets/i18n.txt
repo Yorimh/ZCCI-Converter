@@ -1,0 +1,94 @@
+Configurações|Settings|Ajustes|Paramètres|设置|सेटिंग्स|الإعدادات|Настройки
+Interface|Interface|Interfaz|Interface|界面|इंटरफ़ेस|الواجهة|Интерфейс
+Desempenho|Performance|Rendimiento|Performances|性能|प्रदर्शन|الأداء|Скорость
+Cores do aplicativo|App colors|Colores de la app|Couleurs de l’application|应用颜色|ऐप के रंग|ألوان التطبيق|Цвета приложения
+Cores|Colors|Colores|Couleurs|颜色|रंग|الألوان|Цвета
+Tema|Theme|Tema|Thème|主题|थीम|المظهر|Тема
+Idioma|Language|Idioma|Langue|语言|भाषा|اللغة|Язык
+Modo escuro e claro|Dark and light mode|Modo oscuro y claro|Mode sombre et clair|深色与浅色模式|डार्क और लाइट मोड|الوضع الداكن والفاتح|Тёмный и светлый режим
+Escuro|Dark|Oscuro|Sombre|深色|डार्क|داكن|Тёмная
+Claro|Light|Claro|Clair|浅色|लाइट|فاتح|Светлая
+Sistema|System|Sistema|Système|跟随系统|सिस्टम|النظام|Система
+O que fazer|What to do|Qué hacer|Que faire|操作|क्या करें|الإجراء|Действие
+Comprimir|Compress|Comprimir|Compresser|压缩|कंप्रेस|ضغط|Сжать
+Extrair|Extract|Extraer|Extraire|解压|एक्सट्रैक्ट|استخراج|Распаковать
+Verificar|Check|Verificar|Vérifier|检查|जाँचें|فحص|Проверить
+Onde|Source|Origen|Source|来源|स्रोत|المصدر|Источник
+Um arquivo|One file|Un archivo|Un fichier|单个文件|एक फ़ाइल|ملف واحد|Один файл
+Pasta inteira|Whole folder|Carpeta completa|Dossier entier|整个文件夹|पूरा फ़ोल्डर|مجلد كامل|Вся папка
+Transforma .3ds ou .cci em .zcci, que ocupa menos espaço.|Turns .3ds or .cci into a smaller .zcci.|Convierte .3ds o .cci en un .zcci más pequeño.|Transforme .3ds ou .cci en .zcci plus petit.|将 .3ds 或 .cci 转为更小的 .zcci。|.3ds या .cci को छोटी .zcci में बदलता है।|يحوّل .3ds أو .cci إلى .zcci أصغر.|Превращает .3ds или .cci в меньший .zcci.
+Recupera o .3ds ou .cci a partir de um .zcci.|Restores .3ds or .cci from a .zcci.|Recupera .3ds o .cci desde un .zcci.|Restaure .3ds ou .cci depuis un .zcci.|从 .zcci 还原 .3ds 或 .cci。|.zcci से .3ds या .cci वापस लाता है।|يستعيد .3ds أو .cci من .zcci.|Восстанавливает .3ds или .cci из .zcci.
+Informa se a ROM está criptografada, sem alterar nada.|Tells if the ROM is encrypted; changes nothing.|Indica si la ROM está cifrada, sin cambiar nada.|Indique si la ROM est chiffrée, sans rien modifier.|检查 ROM 是否加密，不做任何修改。|बताता है कि ROM एन्क्रिप्टेड है या नहीं।|يبيّن إن كانت ROM مشفرة دون تغيير.|Проверяет шифрование ROM, ничего не меняя.
+Processa um por um os arquivos da pasta, sem subpastas.|Processes files one by one, no subfolders.|Procesa los archivos uno a uno, sin subcarpetas.|Traite les fichiers un par un, sans sous-dossiers.|逐个处理文件，不含子文件夹。|फ़ाइलें एक-एक करके, सबफ़ोल्डर नहीं।|يعالج الملفات واحدًا تلو الآخر دون المجلدات الفرعية.|Файлы по одному, без подпапок.
+Processa só o arquivo escolhido.|Processes only the chosen file.|Procesa solo el archivo elegido.|Traite seulement le fichier choisi.|仅处理所选文件。|केवल चुनी हुई फ़ाइल।|يعالج الملف المختار فقط.|Только выбранный файл.
+Formato de saída|Output format|Formato de salida|Format de sortie|输出格式|आउटपुट फ़ॉर्मेट|صيغة الناتج|Формат вывода
+Depois de comprimir|After compressing|Después de comprimir|Après compression|压缩后|कंप्रेस के बाद|بعد الضغط|После сжатия
+Apagar o original (após conferir)|Delete original (after checking)|Borrar original (tras verificar)|Supprimer l’original (après contrôle)|删除原文件（校验后）|मूल फ़ाइल हटाएँ (जाँच के बाद)|حذف الأصل (بعد التحقق)|Удалить оригинал (после проверки)
+Seleção|Selection|Selección|Sélection|选择|चयन|التحديد|Выбор
+Escolher arquivo|Choose file|Elegir archivo|Choisir un fichier|选择文件|फ़ाइल चुनें|اختر ملفًا|Выбрать файл
+Escolher pasta|Choose folder|Elegir carpeta|Choisir un dossier|选择文件夹|फ़ोल्डर चुनें|اختر مجلدًا|Выбрать папку
+Iniciar|Start|Iniciar|Démarrer|开始|शुरू करें|ابدأ|Начать
+Cancelar|Cancel|Cancelar|Annuler|取消|रद्द करें|إلغاء|Отмена
+Escolha um arquivo ou uma pasta.|Choose a file or folder.|Elige un archivo o carpeta.|Choisissez un fichier ou dossier.|请选择文件或文件夹。|फ़ाइल या फ़ोल्डर चुनें।|اختر ملفًا أو مجلدًا.|Выберите файл или папку.
+Pronto para iniciar.|Ready to start.|Listo para iniciar.|Prêt.|可以开始。|तैयार।|جاهز للبدء.|Готово к запуску.
+Processando...|Processing...|Procesando...|Traitement...|处理中...|प्रोसेस हो रहा है...|جارٍ المعالجة...|Обработка...
+concluído|done|completado|terminé|完成|पूरा हुआ|اكتمل|готово
+Cancelado|Cancelled|Cancelado|Annulé|已取消|रद्द किया गया|أُلغي|Отменено
+Falha|Failed|Error|Échec|失败|विफल|فشل|Ошибка
+descriptografada|decrypted|descifrada|déchiffrée|未加密|डिक्रिप्टेड|غير مشفرة|расшифрована
+criptografada|encrypted|cifrada|chiffrée|已加密|एन्क्रिप्टेड|مشفرة|зашифрована
+Núcleos usados na compressão|CPU cores for compression|Núcleos para comprimir|Cœurs pour la compression|压缩使用的核心数|कंप्रेशन के लिए कोर|أنوية الضغط|Ядра для сжатия
+Status de serviço|Service status|Estado del servicio|État du service|服务状态|सेवा की स्थिति|حالة الخدمة|Состояние службы
+Status|Status|Estado|État|状态|स्थिति|الحالة|Статус
+Serviço|Service|Servicio|Service|服务|सेवा|الخدمة|Служба
+Notificações|Notifications|Notificaciones|Notifications|通知|सूचनाएँ|الإشعارات|Уведомления
+Bateria|Battery|Batería|Batterie|电池|बैटरी|البطارية|Батарея
+Espaço livre|Free space|Espacio libre|Espace libre|可用空间|खाली जगह|المساحة الحرة|Свободно
+Versão|Version|Versión|Version|版本|संस्करण|الإصدار|Версия
+Abrir ajustes de bateria|Open battery settings|Abrir ajustes de batería|Réglages de batterie|打开电池设置|बैटरी सेटिंग खोलें|إعدادات البطارية|Настройки батареи
+Nível de compressão|Compression level|Nivel de compresión|Niveau de compression|压缩级别|कंप्रेशन स्तर|مستوى الضغط|Уровень сжатия
+Rápido|Fast|Rápido|Rapide|快速|तेज़|سريع|Быстро
+Normal|Normal|Normal|Normal|标准|सामान्य|عادي|Обычно
+Alto|High|Alto|Élevé|高|उच्च|عالٍ|Высоко
+Máximo|Max|Máximo|Maximum|极限|अधिकतम|أقصى|Максимум
+Níveis altos geram arquivos menores, mas demoram mais.|Higher levels make smaller files but take longer.|Los niveles altos reducen más, pero tardan más.|Plus haut : fichiers plus petits, mais plus lent.|级别越高文件越小，但耗时更长。|ऊँचा स्तर: छोटी फ़ाइल, ज़्यादा समय।|المستويات الأعلى أصغر حجمًا لكنها أبطأ.|Выше уровень: меньше файл, но дольше.
+tamanho atual|current size|tamaño actual|taille actuelle|当前大小|मौजूदा आकार|الحجم الحالي|текущий размер
+do original|of original|del original|de l’original|原大小|मूल का|من الأصل|от оригинала
+menor|smaller|menor|plus petit|缩小|छोटा|أصغر|меньше
+em execução|running|en ejecución|en cours|运行中|चालू|قيد التشغيل|работает
+parado (nada sendo processado)|idle|inactivo|inactif|空闲|निष्क्रिय|متوقف|простаивает
+permitidas|allowed|permitidas|autorisées|已允许|अनुमति है|مسموحة|разрешены
+bloqueadas|blocked|bloqueadas|bloquées|已阻止|अवरुद्ध|محظورة|заблокированы
+sem restrições|unrestricted|sin restricciones|sans restriction|无限制|बिना रोक|غير مقيدة|без ограничений
+otimizada (pode encerrar o app)|optimized (may close the app)|optimizada (puede cerrar la app)|optimisée (peut fermer l’appli)|已优化（可能关闭应用）|अनुकूलित (ऐप बंद हो सकता है)|محسّنة (قد تغلق التطبيق)|оптимизирована (может закрыть)
+Material You usa as cores do papel de parede do aparelho.|Material You uses wallpaper colors.|Material You usa los colores del fondo.|Material You suit le fond d’écran.|Material You 使用壁纸颜色。|Material You वॉलपेपर के रंग लेता है।|يستخدم Material You ألوان الخلفية.|Material You берёт цвета обоев.
+Material You exige Android 12 ou mais novo.|Material You needs Android 12+.|Material You requiere Android 12+.|Material You exige Android 12+.|Material You 需要 Android 12+。|Material You के लिए Android 12+ चाहिए।|يتطلب Material You أندرويد 12+.|Нужен Android 12+.
+Sistema acompanha o tema escolhido no Android.|System follows the Android theme.|Sistema sigue el tema de Android.|Système suit le thème d’Android.|跟随 Android 主题。|Android की थीम अपनाता है।|يتبع مظهر أندرويد.|Следует теме Android.
+Mais núcleos comprimem mais rápido, mas gastam mais bateria e esquentam o aparelho. A extração usa um só.|More cores are faster but use more battery and heat up. Extraction uses one.|Más núcleos: más rápido, pero más batería y calor. Extraer usa uno.|Plus de cœurs : plus rapide, mais plus de batterie et de chaleur. L’extraction en utilise un.|核心越多越快，但更耗电发热。解压只用一个。|ज़्यादा कोर तेज़, पर बैटरी व गर्मी ज़्यादा। एक्सट्रैक्ट एक कोर लेता है।|أنوية أكثر أسرع لكنها تستهلك البطارية وتسخّن. الاستخراج يستخدم نواة واحدة.|Больше ядер — быстрее, но расход и нагрев выше. Распаковка использует одно.
+Define a extensão do arquivo recuperado.|Sets the restored file extension.|Define la extensión del archivo.|Définit l’extension du fichier.|设置还原文件的扩展名。|वापस मिली फ़ाइल का एक्सटेंशन।|يحدد امتداد الملف المستعاد.|Расширение восстановленного файла.
+Só apaga se o .zcci, extraído de volta, for idêntico ao original.|Deletes only if the extracted .zcci matches the original.|Solo borra si el .zcci extraído es idéntico.|Supprime seulement si le .zcci extrait est identique.|仅当解压结果与原文件一致时删除。|.zcci निकालने पर मूल जैसी हो तभी हटाता है।|يحذف فقط إذا طابق المستخرج الأصل.|Удаляет, только если распакованное совпадает.
+Lista processada|Processed|Procesados|Traités|已处理|प्रोसेस हुईं|تمت معالجة|Обработано
+Nenhum arquivo compatível nesta pasta.|No matching files in this folder.|No hay archivos compatibles.|Aucun fichier compatible.|此文件夹中没有匹配的文件。|कोई उपयुक्त फ़ाइल नहीं।|لا توجد ملفات مناسبة.|Подходящих файлов нет.
+Não processados|Not processed|Sin procesar|Non traités|未处理|बाकी|غير المعالجة|Не обработано
+Cancelando...|Cancelling...|Cancelando...|Annulation...|正在取消...|रद्द हो रहा है...|جارٍ الإلغاء...|Отмена...
+pulado, a saída já existe|skipped, output exists|omitido, ya existe|ignoré, existe déjà|已跳过，文件已存在|छोड़ा, पहले से है|تم التخطي، موجود|пропущен, уже есть
+não identificada|unknown|no identificada|non identifiée|无法识别|अज्ञात|غير معروفة|не определено
+ROM inválida ou incompleta|invalid or incomplete ROM|ROM inválida o incompleta|ROM invalide ou incomplète|ROM 无效或不完整|अमान्य या अधूरी ROM|ROM غير صالحة أو ناقصة|неверный или неполный ROM
+criptografada ou inválida|encrypted or invalid|cifrada o inválida|chiffrée ou invalide|已加密或无效|एन्क्रिप्टेड या अमान्य|مشفرة أو غير صالحة|зашифрован или повреждён
+ROM criptografada|encrypted ROM|ROM cifrada|ROM chiffrée|ROM 已加密|एन्क्रिप्टेड ROM|ROM مشفرة|ROM зашифрован
+não foi possível|could not|no se pudo|impossible de|无法|नहीं हो सका:|تعذّر|не удалось
+abrir|open|abrir|ouvrir|打开|खोलना|الفتح|открыть
+gravar|write|grabar|écrire|写入|लिखना|الكتابة|записать
+criar a saída|create output|crear la salida|créer la sortie|创建输出|आउटपुट बनाना|إنشاء الناتج|создать файл
+comprimido, original mantido|compressed, original kept|comprimido, original conservado|compressé, original conservé|已压缩，保留原文件|कंप्रेस हुई, मूल सुरक्षित|تم الضغط وأُبقي الأصل|сжат, оригинал сохранён
+original apagado|original deleted|original borrado|original supprimé|原文件已删除|मूल हटाई गई|حُذف الأصل|оригинал удалён
+o conteúdo não confere|content mismatch|el contenido no coincide|contenu différent|内容不一致|सामग्री मेल नहीं खाती|المحتوى غير مطابق|данные не совпадают
+o sistema recusou|system refused|el sistema lo rechazó|refusé par le système|系统拒绝|सिस्टम ने मना किया|رفض النظام|система отказала
+origem e destino são o mesmo arquivo|source and output are the same|origen y destino iguales|source et sortie identiques|源和目标相同|स्रोत और आउटपुट एक हैं|المصدر والناتج متطابقان|источник и результат совпадают
+Arquivo .zcci incompleto ou corrompido.|Incomplete or corrupt .zcci.|.zcci incompleto o dañado.|.zcci incomplet ou corrompu.|.zcci 不完整或损坏。|अधूरी या खराब .zcci।|ملف .zcci ناقص أو تالف.|.zcci повреждён.
+Pasta|Folder|Carpeta|Dossier|文件夹|फ़ोल्डर|المجلد|Папка
+erro desconhecido|unknown error|error desconocido|erreur inconnue|未知错误|अज्ञात त्रुटि|خطأ غير معروف|неизвестная ошибка
+Sobre|About|Acerca de|À propos|关于|परिचय|حول|О программе
+Desenvolvido por|Developed by|Desarrollado por|Développé par|开发者|निर्माता|تطوير|Разработчик
+Créditos|Credits|Créditos|Crédits|致谢|श्रेय|الشكر|Благодарности
+Abrir GitHub|Open GitHub|Abrir GitHub|Ouvrir GitHub|打开 GitHub|GitHub खोलें|فتح GitHub|Открыть GitHub

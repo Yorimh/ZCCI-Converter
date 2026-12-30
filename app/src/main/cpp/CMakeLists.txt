@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.22)
+project(zccizstd C)
+include(FetchContent)
+# baixa o Zstandard oficial; SOURCE_SUBDIR inexistente evita o build próprio dele
+FetchContent_Declare(zstd URL https://github.com/facebook/zstd/archive/refs/tags/v1.5.6.tar.gz SOURCE_SUBDIR none)
+FetchContent_MakeAvailable(zstd)
+file(GLOB SRC ${zstd_SOURCE_DIR}/lib/common/*.c ${zstd_SOURCE_DIR}/lib/compress/*.c ${zstd_SOURCE_DIR}/lib/decompress/*.c)
+add_library(zccizstd SHARED jni.c ${SRC})
+target_include_directories(zccizstd PRIVATE ${zstd_SOURCE_DIR}/lib ${zstd_SOURCE_DIR}/lib/common)
+target_compile_definitions(zccizstd PRIVATE ZSTD_DISABLE_ASM=1)
+target_link_options(zccizstd PRIVATE -Wl,-z,max-page-size=16384)
