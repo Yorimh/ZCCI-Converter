@@ -15,7 +15,7 @@ Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,par
 - Continua em segundo plano e permite cancelar
 - Pode apagar o original depois de conferir
 - Tema claro, escuro ou do sistema, e Material You
-- 8 idiomas
+- Suporte a 8 idiomas
 
 ## Como usar
 
