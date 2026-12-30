@@ -18,9 +18,24 @@ Um aplicativo Android que comprime ROMs de Nintendo 3DS para o formato .zcci,par
 - 8 idiomas
 
 ## Como usar
-1. Escolha Comprimir, Extrair ou Verificar.
-2. Selecione um arquivo ou uma pasta.
-3. Toque em Iniciar.
+
+### Comprimir (.3ds ou .cci → .zcci)
+1. Toque em **Comprimir**.
+2. Escolha **Um arquivo** ou **Pasta inteira**.
+3. Selecione a ROM descriptografada ou a pasta.
+4. Toque em **Iniciar**. Com um arquivo, escolha onde salvar; na pasta, o resultado fica nela.
+
+O nível de compressão fica em **⚙ → Desempenho**.
+
+### Extrair (.zcci → .3ds ou .cci)
+1. Toque em **Extrair**.
+2. Escolha um arquivo ou pasta e o formato de saída.
+3. Selecione e toque em **Iniciar**.
+
+### Verificar criptografia
+1. Toque em **Verificar**.
+2. Selecione um .3ds, .cci ou uma pasta.
+3. Toque em **Iniciar** e veja o resultado. Nada é alterado.
 
 ## Avisos
 Use apenas dumps descriptografados dos seus próprios jogos. Guarde os originais até testar o `.zcci` no emulador.
